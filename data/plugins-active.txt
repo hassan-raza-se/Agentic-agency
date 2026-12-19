@@ -13,3 +13,4 @@ svg-support
 updraftplus
 wordfence
 wp-super-cache
+birunix-site-tweaks

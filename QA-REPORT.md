@@ -29,6 +29,7 @@ Every published URL in the sitemap (26 pages and posts, plus the 3 pages added t
 | 8 | The new chat plugin was white and purple on a dark site | Restyled to the site's colours and font (v1.0.3) |
 | 9 | The chat button would cover the footer's last row, and on phones the robot mascot | Footer gets bottom padding when the chat is on; the mascot moves up on phones |
 | 10 | On phones the robot's speech bubble covered page text (homepage intro, case study contents) | Speech bubble hidden below 900px; the robot stays |
+| 11 | Case studies and the new pages also printed the theme's post title as a hidden second H1 | New "Birunix Site Tweaks" plugin stops the theme title on pages built with the site design; each page has one H1 |
 
 ## Needs the owner
 
