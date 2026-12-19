@@ -1,0 +1,7 @@
+.env
+*.sql
+*.sql.gz
+**/backup_*-db*.gz
+.DS_Store
+__MACOSX/
+node_modules/

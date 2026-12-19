@@ -1,0 +1,332 @@
+/*
+ * Portfolio Grid Widget — Styles
+ * Author: Hafiz Burhan Ulhaq | hafizburhanulhaq.com
+ * Mirrors the React component styling 1:1
+ */
+
+/* ── Section ──────────────────────────────────────────────────────── */
+.pgw-section {
+  background-color: #ffffff;
+  padding: 72px 0 80px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* ── Grid root ────────────────────────────────────────────────────── */
+.pgw-grid-root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 80px;
+  box-sizing: border-box;
+}
+
+/* ── Meta bar ─────────────────────────────────────────────────────── */
+.pgw-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pgw-meta-bar .pgw-count-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  color: #94A3B8;
+  margin: 0;
+}
+
+.pgw-meta-bar .pgw-count-num {
+  color: #0F172A;
+  font-weight: 700;
+}
+
+.pgw-hover-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background-color: #EFF6FF;
+  border: 1px solid #DBEAFE;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1A7FE8;
+}
+
+/* ── Masonry grid (3 columns) ─────────────────────────────────────── */
+.pgw-masonry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.pgw-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Card wrap ─────────────────────────────────────────────────────── */
+.pgw-card-wrap {
+  margin-bottom: 20px;
+}
+
+.pgw-card-wrap:last-child {
+  margin-bottom: 0;
+}
+
+/* ── Card ──────────────────────────────────────────────────────────── */
+.pgw-card {
+  position: relative !important;
+  border-radius: 16px;
+  overflow: hidden !important;
+  cursor: pointer;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  transform: scale(1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  background-color: #1E293B;
+  box-sizing: border-box !important;
+  width: 100%;
+  /* height is always set inline by JS — this ensures child abs positioning works */
+  display: block;
+}
+
+.pgw-card:hover {
+  box-shadow: 0 12px 40px rgba(26, 127, 232, 0.22) !important;
+  transform: scale(1.01) !important;
+}
+
+/* ── Card image — strong overrides to beat theme global img styles ── */
+.pgw-card .pgw-card-img,
+.pgw-card img.pgw-card-img {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transition: transform 0.5s ease;
+  z-index: 1;
+}
+
+.pgw-card:hover .pgw-card-img,
+.pgw-card:hover img.pgw-card-img {
+  transform: scale(1.06) !important;
+}
+
+/* ── Category badge ─────────────────────────────────────────────────── */
+.pgw-card .pgw-badge {
+  position: absolute !important;
+  top: 14px !important;
+  left: 14px !important;
+  z-index: 4 !important;
+  display: inline-flex !important;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background-color: #EFF6FF !important;
+  color: #1A7FE8 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(26, 127, 232, 0.18) !important;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+
+/* ── Year pill ──────────────────────────────────────────────────────── */
+.pgw-card .pgw-year {
+  position: absolute !important;
+  top: 14px !important;
+  right: 14px !important;
+  z-index: 4 !important;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  background-color: rgba(0, 0, 0, 0.45) !important;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8) !important;
+  line-height: 1.4;
+}
+
+/* ── Overlay ────────────────────────────────────────────────────────── */
+.pgw-card .pgw-overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.88) 0%,
+    rgba(0, 0, 0, 0.55) 50%,
+    rgba(0, 0, 0, 0.1) 100%
+  ) !important;
+  opacity: 0 !important;
+  transition: opacity 0.3s ease !important;
+  z-index: 2 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  padding: 24px !important;
+  box-sizing: border-box !important;
+  pointer-events: none;
+}
+
+.pgw-card:hover .pgw-overlay {
+  opacity: 1 !important;
+  pointer-events: auto;
+}
+
+/* ── Accent line ────────────────────────────────────────────────────── */
+.pgw-accent-line {
+  width: 36px;
+  height: 3px;
+  border-radius: 9999px;
+  margin-bottom: 12px;
+  transform: translateY(10px);
+  transition: transform 0.35s ease 0.05s;
+}
+
+.pgw-card:hover .pgw-accent-line {
+  transform: translateY(0);
+}
+
+/* ── Card title ─────────────────────────────────────────────────────── */
+.pgw-card-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+  transform: translateY(12px);
+  transition: transform 0.35s ease 0.08s;
+  line-height: 1.2;
+}
+
+.pgw-card:hover .pgw-card-title {
+  transform: translateY(0);
+}
+
+/* ── Card subtitle ──────────────────────────────────────────────────── */
+.pgw-card-subtitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0 0 18px;
+  transform: translateY(12px);
+  transition: transform 0.35s ease 0.1s;
+}
+
+.pgw-card:hover .pgw-card-subtitle {
+  transform: translateY(0);
+}
+
+/* ── Card button ────────────────────────────────────────────────────── */
+.pgw-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  padding: 9px 18px;
+  border-radius: 9999px;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transform: translateY(14px);
+  transition: transform 0.35s ease 0.12s;
+  line-height: 1;
+}
+
+.pgw-card:hover .pgw-btn {
+  transform: translateY(0);
+}
+
+/* ── Filter bar (shortcode) ─────────────────────────────────────────── */
+.pgw-filter-bar {
+  width: 100%;
+}
+
+.pgw-filter-inner {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pgw-filter-btn {
+  padding: 9px 20px;
+  border-radius: 9999px;
+  border: 1.5px solid #E2E8F0;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #64748B;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.pgw-filter-btn:hover {
+  border-color: rgba(26, 127, 232, 0.4);
+  color: #1A7FE8;
+}
+
+.pgw-filter-btn--active {
+  border-color: #1A7FE8 !important;
+  background-color: #1A7FE8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 16px rgba(26, 127, 232, 0.35) !important;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .pgw-grid-root {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .pgw-grid-root {
+    padding: 0 24px;
+  }
+  .pgw-masonry-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pgw-masonry-grid {
+    grid-template-columns: 1fr;
+  }
+  .pgw-grid-root {
+    padding: 0 16px;
+  }
+}

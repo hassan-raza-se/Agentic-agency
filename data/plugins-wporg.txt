@@ -1,0 +1,12 @@
+# Installed from WordPress.org by ./setup.sh (latest version)
+all-in-one-seo-pack
+akismet
+better-search-replace
+broken-link-checker-seo
+elementor
+google-analytics-for-wordpress
+optinmonster
+svg-support
+updraftplus
+wordfence
+wp-super-cache

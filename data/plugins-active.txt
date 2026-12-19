@@ -1,0 +1,15 @@
+# Plugins ./setup.sh activates (same as live birunix.com on 19 Dec 2026)
+all-in-one-seo-pack
+better-search-replace
+birunix-ai-chat
+birunix-performance
+broken-link-checker-seo
+elementor
+google-analytics-for-wordpress
+mcp-adapter
+optinmonster
+pro-elements
+svg-support
+updraftplus
+wordfence
+wp-super-cache
