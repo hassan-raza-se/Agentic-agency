@@ -35,6 +35,8 @@ To move it onto a real domain, set `SITE_URL` in `.env` to that domain before ru
 | Path | Contents |
 |---|---|
 | `data/birunix-content.xml` | Every page, post, case study, Elementor template, menu and custom code snippet (WordPress export format) |
+| `data/case-studies/`, `data/pages/` | The case study, Privacy Policy, Terms of Service and Case Studies pages as standalone HTML |
+| `QA-REPORT.md` | Site-wide QA results and fixes (19 Dec 2026) |
 | `media/` | The site's uploaded images and files (`wp-content/uploads`) |
 | `wp-content/themes/` | Hello Elementor (active) and Ipsum |
 | `wp-content/plugins/` | Plugins that aren't on WordPress.org |

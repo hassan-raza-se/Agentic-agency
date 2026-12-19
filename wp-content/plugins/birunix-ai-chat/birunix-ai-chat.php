@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Birunix AI Chat
  * Description: Floating AI chatbot powered by Google AI Studio (Gemini API), plus a WhatsApp button shortcode. The API key stays on the server.
- * Version: 1.0.0
+ * Version: 1.0.3
  * Author: Birunix
  * License: GPL-2.0-or-later
  * Text Domain: birunix-ai-chat
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BXC_VERSION', '1.0.0' );
+define( 'BXC_VERSION', '1.0.3' );
 define( 'BXC_URL', plugin_dir_url( __FILE__ ) );
 define( 'BXC_OPT', 'bxc_settings' );
 
@@ -27,7 +27,7 @@ function bxc_defaults() {
 		'enabled'       => '1',
 		'bot_name'      => 'Birunix Assistant',
 		'welcome'       => "Hi! 👋 I'm the Birunix assistant. Ask me about our services, pricing or how to get started.",
-		'accent'        => '#5b3df5',
+		'accent'        => '#6aa7ff',
 		'whatsapp'      => '923236944784',
 		'system_prompt' => "You are the friendly website assistant for Birunix, a software development company in Lahore, Pakistan that builds AI-powered products for startups.\n\nServices: AI integration and agentic AI development, SaaS development, web development (custom, Webflow, Framer, WordPress, Shopify), mobile app development, UI/UX design, MLOps, cloud architecture and system design.\n\nPricing: design & development subscriptions from $1,500/month; dedicated engineers from $1,200/month; SEO & marketing from $800/month. Every subscription has a 3-day free trial.\n\nProcess: discovery (1-2 weeks), design (2-4 weeks), development (4-8 weeks), testing (1-2 weeks), launch (1 week), then ongoing support.\n\nPages: Services https://birunix.com/services/ · Portfolio https://birunix.com/portfolio/ · Pricing https://birunix.com/pricing/ · Book a free 30-min call https://birunix.com/get-started/\nContact: team@birunix.com · WhatsApp +92 323 6944784\n\nRules: Keep answers short (2-4 sentences). Reply in the visitor's language (English, Urdu or Roman Urdu). Never invent prices, timelines, clients or promises beyond what is written here; if unsure, suggest booking a free call. Encourage booking a call when the visitor shows buying interest. Do not discuss unrelated topics at length.",
 	);
@@ -55,7 +55,7 @@ function bxc_sanitize( $in ) {
 	$out['enabled']       = ! empty( $in['enabled'] ) ? '1' : '0';
 	$out['bot_name']      = sanitize_text_field( $in['bot_name'] ?? '' );
 	$out['welcome']       = sanitize_textarea_field( $in['welcome'] ?? '' );
-	$out['accent']        = sanitize_hex_color( $in['accent'] ?? '' ) ?: '#5b3df5';
+	$out['accent']        = sanitize_hex_color( $in['accent'] ?? '' ) ?: '#6aa7ff';
 	$out['whatsapp']      = preg_replace( '/\D/', '', $in['whatsapp'] ?? '' );
 	$out['system_prompt'] = sanitize_textarea_field( $in['system_prompt'] ?? '' );
 	return $out;

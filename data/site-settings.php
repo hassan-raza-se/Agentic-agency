@@ -21,6 +21,12 @@ update_option( 'blogname', 'Birunix' );
 update_option( 'blogdescription', 'AI agents, engineered for production' );
 update_option( 'timezone_string', 'Asia/Karachi' );
 
+// Privacy policy page used by WordPress.
+$privacy = bx_page_id( 'privacy-policy' );
+if ( $privacy ) {
+	update_option( 'wp_page_for_privacy_policy', $privacy );
+}
+
 // Elementor: active kit (global colours, fonts, site settings).
 $kit = get_page_by_path( 'default-kit', OBJECT, 'elementor_library' );
 if ( $kit ) {
